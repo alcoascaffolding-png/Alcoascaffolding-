@@ -3,10 +3,10 @@ module.exports = {
     collect: {
       staticDistDir: './dist',
       url: [
-        'http://localhost/index.html',
-        'http://localhost/products/couplers/index.html',
-        'http://localhost/scaffolding-rental-abu-dhabi/index.html',
-        'http://localhost/blog/scaffolding-rental-cost-abu-dhabi-2026/index.html',
+        'http://localhost/',
+        'http://localhost/products/couplers/',
+        'http://localhost/scaffolding-rental-abu-dhabi/',
+        'http://localhost/blog/scaffolding-rental-cost-abu-dhabi-2026/',
       ],
       numberOfRuns: 1,
     },

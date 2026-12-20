@@ -176,9 +176,9 @@ const Footer = () => {
 
         <div className="border-t border-gray-200 dark:border-gray-700 pt-8 text-center text-sm text-gray-500 dark:text-gray-400">
           <p>© {currentYear} Alcoa Aluminium Scaffolding L.L.C - S.P.C. All rights reserved.</p>
-          <p className="mt-2 break-words px-2 text-xs">
+          {/*<p className="mt-2 break-words px-2 text-xs">
             NAP: Alcoa Aluminium Scaffolding LLC · Musaffah, Abu Dhabi, UAE · {PHONE_PRIMARY} · https://alcoascaffolding.com
-          </p>
+          </p>*/}
         </div>
       </div>
     </footer>
