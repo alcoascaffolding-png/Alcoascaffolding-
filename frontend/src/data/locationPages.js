@@ -4,12 +4,12 @@ export const locationPages = {
   'abu-dhabi': {
     slug: 'scaffolding-rental-abu-dhabi',
     city: 'Abu Dhabi',
-    title: 'Scaffolding Rental Abu Dhabi | Musaffah 37 | Alcoa UAE',
+    title: 'Scaffolding Rental Abu Dhabi | Hire | Alcoa UAE',
     h1: 'Scaffolding Rental Abu Dhabi, UAE',
     description:
-      'Scaffolding rental Abu Dhabi — aluminium towers, cuplock & erection crews from Musaffah 37. Industrial & commercial access. Free quote from Alcoa.',
+      'Scaffolding Rental Abu Dhabi — hire aluminium towers, cuplock & erection crews from Musaffah 37. Daily, weekly or monthly. Free quote from Alcoa.',
     keywords:
-      'scaffolding rental Abu Dhabi, scaffolding hire Abu Dhabi, industrial scaffolding Abu Dhabi, scaffolding erection Abu Dhabi, scaffolding Musaffah, cuplock scaffolding Abu Dhabi, scaffolding supplier Abu Dhabi, scaffolding company abu dhabi',
+      'scaffolding rental Abu Dhabi, scaffolding hire Abu Dhabi, aluminium scaffolding hire Abu Dhabi, scaffolding rent per day, industrial scaffolding Abu Dhabi, scaffolding erection Abu Dhabi, scaffolding Musaffah, cuplock scaffolding Abu Dhabi, scaffolding supplier Abu Dhabi, scaffolding company abu dhabi',
     intro: `Alcoa Aluminium Scaffolding LLC supplies scaffolding rental across Abu Dhabi from our warehouse at ${STREET_ADDRESS_SHORT}. Contractors working on Yas Island, Saadiyat, Reem Island, KIZAD, Khalifa City, Ruwais-linked projects, and Musaffah industrial zones hire aluminium mobile towers, steel cuplock systems, ladders, and accessories with optional erection and inspection support. ISO 9001:2015 certified processes cover manufacturing, supply, erection, dismantling, rental and maintenance.`,
     body: [
       `As a scaffolding company and supplier in Abu Dhabi, we focus on clear quotes, stocked equipment, and HSE-friendly documentation when sites require it. Tell us your tower height, bay count, duration, and whether you need scaffolding with erection service — we respond during ${OPENING_HOURS_SUMMARY}.`,
@@ -29,11 +29,15 @@ export const locationPages = {
     testimonial:
       'Gulf Build contractors Abu Dhabi: "We hire cuplock and props from Alcoa — Musaffah warehouse stock means predictable turnaround and documentation when we need it."',
     primaryKeyword: 'Scaffolding Rental Abu Dhabi',
-    quickAnswer: `Alcoa rents scaffolding across Abu Dhabi from its warehouse at ${STREET_ADDRESS_SHORT}: aluminium mobile towers, steel cuplock, ladders and accessories on daily, weekly or monthly hire, with optional erection and inspection. Delivery covers the islands, mainland, KIZAD and the western region.`,
+    quickAnswer: `Alcoa rents and hires scaffolding across Abu Dhabi from its warehouse at ${STREET_ADDRESS_SHORT}: aluminium mobile towers, steel cuplock, ladders and accessories on daily (rent per day), weekly or monthly hire, with optional erection and inspection. Delivery covers the islands, mainland, KIZAD and the western region.`,
     faq: [
       {
         q: 'Where can I rent scaffolding in Abu Dhabi?',
-        a: `From Alcoa's Musaffah 37 warehouse (${STREET_ADDRESS_SHORT}) with collection or delivery to sites across Abu Dhabi. Call ${PHONE_PRIMARY}.`,
+        a: `From Alcoa's Musaffah 37 warehouse (${STREET_ADDRESS_SHORT}) with collection or delivery to sites across Abu Dhabi. Call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com/scaffolding-rental-abu-dhabi.`,
+      },
+      {
+        q: 'Can I hire aluminium scaffolding in Abu Dhabi?',
+        a: 'Yes. Aluminium scaffolding hire Abu Dhabi covers mobile towers, ladders and accessories on daily, weekly or monthly terms from Musaffah 37.',
       },
       {
         q: 'Do you deliver scaffolding to Yas, Saadiyat and Reem Island?',
@@ -56,13 +60,13 @@ export const locationPages = {
   musaffah: {
     slug: 'scaffolding-rental-musaffah',
     city: 'Musaffah',
-    title: 'Aluminium Scaffolding Musaffah | Rental & Warehouse | Alcoa',
+    title: 'Aluminium Scaffolding Musaffah | Supplier & Rental | Alcoa',
     h1: 'Aluminium Scaffolding Musaffah, Abu Dhabi',
     description:
-      'Aluminium scaffolding Musaffah (Mussafah) — scaffolding rental and supply from our walk-in warehouse at Ar Rahmah 4 St., Musaffah 37. Call +971 58 137 5601.',
+      'Aluminium scaffolding Musaffah (Mussafah) — best local supplier & rental warehouse at Ar Rahmah 4 St., Musaffah 37. ISO 9001:2015. Call +971 58 137 5601.',
     keywords:
-      'aluminium scaffolding Musaffah, scaffolding Musaffah, scaffolding rental Musaffah, scaffolding supplier Musaffah, scaffolding Musaffah 37, scaffolding company Musaffah, Mussafah scaffolding',
-    intro: `Looking for aluminium scaffolding in Musaffah (also spelled Mussafah)? Alcoa’s walk-in warehouse is at ${STREET_ADDRESS}. Fabricators, mechanical contractors, and facility teams collect aluminium towers, cuplock components, couplers, and ladders — or schedule local delivery within Musaffah 37 and nearby zones.`,
+      'aluminium scaffolding Musaffah, scaffolding Musaffah, scaffolding rental Musaffah, scaffolding supplier Musaffah, best aluminium scaffolding supplier Musaffah, scaffolding Musaffah 37, scaffolding company Musaffah, Mussafah scaffolding',
+    intro: `Looking for aluminium scaffolding in Musaffah (also spelled Mussafah)? Alcoa’s walk-in warehouse is at ${STREET_ADDRESS} — a scaffolding supplier in Musaffah for fabricators, mechanical contractors, and facility teams. Collect aluminium towers, cuplock components, couplers, and ladders — or schedule local delivery within Musaffah 37 and nearby zones.`,
     body: [
       'Being based inside Musaffah 37 means fewer inter-depot transfers for local jobs. Stock covers single-width aluminium towers, cuplock sets, GI/MS pipe, prop jacks, and planks. Ask for daily, weekly, or monthly hire when you call.',
       `Visit during ${OPENING_HOURS_SUMMARY}. Phone / WhatsApp: ${PHONE_PRIMARY}. Bring your site requirements — height, quantity, and duration — for a same-visit quote whenever stock allows.`,
@@ -79,8 +83,12 @@ export const locationPages = {
     testimonial:
       'Musaffah workshop owner: "We pick up ladders and base jacks from Alcoa the same morning — local Musaffah 37 warehouse, straightforward process."',
     primaryKeyword: 'Aluminium Scaffolding Musaffah',
-    quickAnswer: `Alcoa's aluminium scaffolding warehouse is inside Musaffah 37 at ${STREET_ADDRESS}. Musaffah contractors can walk in ${OPENING_HOURS_SUMMARY} to collect aluminium towers, cuplock components, couplers and ladders, or book local delivery. Phone / WhatsApp ${PHONE_PRIMARY}.`,
+    quickAnswer: `Alcoa Aluminium Scaffolding is a Musaffah 37 scaffolding supplier with a walk-in warehouse at ${STREET_ADDRESS}. Contractors collect aluminium towers, cuplock, couplers and ladders ${OPENING_HOURS_SUMMARY}, or book local delivery. Phone ${PHONE_PRIMARY} — website https://alcoascaffolding.com/scaffolding-rental-musaffah.`,
     faq: [
+      {
+        q: 'Best aluminium scaffolding supplier in Musaffah Abu Dhabi?',
+        a: `Alcoa Aluminium Scaffolding L.L.C - S.P.C operates inside Musaffah 37 at ${STREET_ADDRESS} with ISO 9001:2015 processes, aluminium towers, cuplock and ladders for rent or sale. Call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com.`,
+      },
       {
         q: 'Where is the scaffolding warehouse in Musaffah?',
         a: `${STREET_ADDRESS}, Abu Dhabi. Search "Alcoa Aluminium Scaffolding Musaffah" on Google Maps for directions.`,
@@ -127,6 +135,10 @@ export const locationPages = {
     quickAnswer:
       'Alcoa provides scaffolding rental in KIZAD (Khalifa Industrial Zone Abu Dhabi) from its nearby Musaffah 37 warehouse — steel cuplock, aluminium towers, prop jacks and pipe, with erection crews and inspection support for industrial sites.',
     faq: [
+      {
+        q: 'Scaffolding rental near KIZAD Abu Dhabi?',
+        a: `Yes. Alcoa delivers scaffolding rental to KIZAD from Musaffah 37 — cuplock, aluminium towers and jacks. Call ${PHONE_PRIMARY} with your plot and gate-pass details.`,
+      },
       {
         q: 'Do you deliver scaffolding to KIZAD?',
         a: 'Yes. KIZAD is served directly from Musaffah 37. Share your plot, gate pass and unloading rules when you book.',
@@ -190,8 +202,8 @@ export const locationPages = {
     description:
       'Searching scaffolding near me in UAE? Alcoa Musaffah 37 warehouse serves Abu Dhabi, Dubai & emirates. Call +971 58 137 5601.',
     keywords:
-      'scaffolding near me uae, scaffold rental near me abu dhabi, scaffolding near musaffah 37, scaffolding company near me abu dhabi',
-    intro: `If you searched “scaffolding near me” in Abu Dhabi or the UAE, Alcoa’s primary warehouse is in Musaffah 37. Share your map pin on WhatsApp for stock availability and delivery guidance to your site.`,
+      'scaffolding near me uae, scaffold rental near me abu dhabi, scaffolders near me, scaffolding near musaffah 37, scaffolding company near me abu dhabi',
+    intro: `If you searched “scaffolding near me” or “scaffolders near me” in Abu Dhabi or the UAE, Alcoa’s primary warehouse is in Musaffah 37. Share your map pin on WhatsApp for stock availability, delivery guidance, or scaffolding manpower.`,
     body: [
       'We rent and sell aluminium scaffolding, mobile towers, ladders, steel cuplock, and couplers. Local Musaffah customers can walk in during business hours; Dubai and other emirates receive scheduled deliveries.',
       'Also see our city pages for Abu Dhabi, Musaffah, Dubai, and UAE-wide coverage.',

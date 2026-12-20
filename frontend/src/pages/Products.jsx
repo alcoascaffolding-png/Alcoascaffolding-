@@ -360,6 +360,26 @@ const Products = () => {
         </div>
       </section>
 
+      {productsMeta.faq?.length > 0 && (
+        <section className="bg-gray-50 py-14 dark:bg-gray-900 sm:py-16">
+          <div className="container-custom max-w-3xl">
+            <h2 className="text-2xl font-bold text-gray-900 dark:text-white sm:text-3xl">
+              Frequently asked questions
+            </h2>
+            <div className="mt-8 divide-y divide-gray-200 rounded-xl border border-gray-200 bg-white dark:divide-gray-700 dark:border-gray-700 dark:bg-gray-800">
+              {productsMeta.faq.map((item) => (
+                <details key={item.q} className="group p-5">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-gray-900 dark:text-white">
+                    {item.q}
+                  </summary>
+                  <p className="mt-3 leading-relaxed text-gray-600 dark:text-gray-300">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Bottom CTA */}
       <section className="bg-surface-muted dark:bg-surface-muted-dark py-16 transition-theme">
         <div className="container-custom text-center">

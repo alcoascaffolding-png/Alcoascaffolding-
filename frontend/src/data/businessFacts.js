@@ -7,7 +7,13 @@
 export const SITE_URL = 'https://alcoascaffolding.com';
 export const SITE_NAME = 'Alcoa Aluminium Scaffolding';
 export const LEGAL_NAME = 'ALCOA ALUMINIUM SCAFFOLDING - L.L.C - S.P.C';
-export const BRAND_ALIASES = ['Alcoa Scaffold UAE', 'Alcoa Scaffolding Abu Dhabi', 'Alcoa Scaffolding'];
+export const BRAND_ALIASES = [
+  'Alcoa Scaffold UAE',
+  'Alcoa Scaffolding Abu Dhabi',
+  'Alcoa Scaffolding',
+  'Alcoa Aluminium Scaffolding LLC',
+  'ALCOA ALUMINIUM SCAFFOLDING L.L.C - S.P.C',
+];
 
 /** Verified contact */
 export const PHONE_PRIMARY = '+971 58 137 5601';

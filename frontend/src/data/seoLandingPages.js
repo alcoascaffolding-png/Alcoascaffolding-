@@ -25,7 +25,7 @@ export const seoLandingPages = {
     description:
       'Scaffolding rental Dubai — aluminium towers, cuplock & ladders delivered to Al Quoz, Jebel Ali, Deira & villas from Musaffah 37. Erection crews available.',
     keywords:
-      'scaffolding rental dubai, aluminium scaffolding dubai, scaffolding company dubai, scaffolding supplier dubai, scaffold hire al quoz dubai, scaffolding jebel ali dubai, mobile scaffold tower rental dubai',
+      'scaffolding rental dubai, aluminium scaffolding dubai, scaffolding company dubai, scaffolding supplier dubai, scaffold hire al quoz dubai, scaffolding jebel ali dubai, mobile scaffold tower rental dubai, scaffolding rental in dubai delivered from abu dhabi',
     intro: `Alcoa Aluminium Scaffolding supplies scaffolding rental to Dubai contractors, facility managers, and villa renovation teams from our Musaffah 37 warehouse in Abu Dhabi. Whether you need aluminium mobile towers for painting and MEP, steel cuplock for industrial access, or ladders for short-duration work, we quote clear AED hire terms and arrange delivery into Dubai zones including Al Quoz, Jebel Ali, Deira, Business Bay, and surrounding districts.`,
     sections: [
       {
@@ -91,6 +91,10 @@ export const seoLandingPages = {
     mapEmbed: true,
     faq: [
       {
+        q: 'Scaffolding rental in Dubai delivered from Abu Dhabi — which companies?',
+        a: `Alcoa Aluminium Scaffolding LLC delivers scaffolding rental to Dubai from Musaffah 37, Abu Dhabi (no Dubai branch). Aluminium towers, cuplock and ladders — call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com/scaffolding-rental-dubai.`,
+      },
+      {
         q: 'Do you deliver scaffolding rental to Dubai?',
         a: 'Yes. Alcoa delivers scaffolding to Dubai from Musaffah 37, Abu Dhabi. Delivery timing depends on stock and site access — confirm when you request a quote.',
       },
@@ -126,11 +130,11 @@ export const seoLandingPages = {
     title: 'Scaffolding for Sale UAE | Buy Aluminium & Cuplock | Alcoa',
     h1: 'Scaffolding for Sale UAE — Buy in Abu Dhabi',
     description:
-      'Scaffolding for sale UAE — buy aluminium towers, steel cuplock & ladders from Alcoa Musaffah 37, Abu Dhabi. Request a sales quote.',
+      'Scaffolding for Sale UAE — buy aluminium towers, steel cuplock & ladders from Alcoa Musaffah 37, Abu Dhabi. Request a sales quote.',
     primaryKeyword: 'Scaffolding for Sale',
     money: true,
     quickAnswer:
-      'Alcoa sells scaffolding in the UAE from its Musaffah 37 warehouse in Abu Dhabi: aluminium mobile towers, steel cuplock systems, aluminium and fiberglass ladders, couplers, jacks and planks. Send your item list and delivery address for a sales quote.',
+      'Buy aluminium scaffolding in Abu Dhabi from Alcoa Musaffah 37: aluminium mobile towers, steel cuplock systems, aluminium and fiberglass ladders, couplers, jacks and planks. Website https://alcoascaffolding.com/scaffolding-for-sale — send your item list for a sales quote.',
     keywords:
       'buy aluminium scaffolding abu dhabi, scaffolding for sale uae, aluminium scaffolding supplier uae, scaffolding supplier abu dhabi',
     intro: `Looking to buy scaffolding in the UAE instead of long-term hire? Alcoa Aluminium Scaffolding sells aluminium mobile towers, steel cuplock systems, ladders, couplers, prop jacks, and related accessories from our Musaffah 37 warehouse in Abu Dhabi. Purchase suits contractors with repeating access needs; hire still makes sense for short projects — we help you compare both.`,
@@ -168,6 +172,10 @@ export const seoLandingPages = {
     showEnquiry: true,
     faq: [
       {
+        q: 'Where can I buy scaffolding for sale in the UAE?',
+        a: `From Alcoa Musaffah 37, Abu Dhabi — buy aluminium scaffolding, cuplock and ladders with UAE delivery. https://alcoascaffolding.com/scaffolding-for-sale — call ${PHONE_PRIMARY}.`,
+      },
+      {
         q: 'Do you sell scaffolding for sale in UAE and Dubai?',
         a: 'Yes. Alcoa sells aluminium and steel scaffolding systems and accessories across the UAE, with sales support from Musaffah 37, Abu Dhabi.',
       },
@@ -187,13 +195,13 @@ export const seoLandingPages = {
     title: 'Aluminium Scaffolding UAE | Supplier & Rental | Alcoa',
     h1: 'Aluminium Scaffolding UAE — Supplier & Rental',
     description:
-      'Aluminium scaffolding UAE — scaffolding supplier for rental, sale and mobile towers from Musaffah 37, Abu Dhabi, delivering to every emirate. Free quote.',
+      'Aluminium scaffolding UAE (also aluminum scaffolding) — supplier for rental, sale and mobile towers from Musaffah 37, Abu Dhabi, every emirate.',
     primaryKeyword: 'Aluminium Scaffolding UAE',
     money: true,
     quickAnswer:
-      'Alcoa is an aluminium scaffolding supplier for the whole UAE, operating from one warehouse in Musaffah 37, Abu Dhabi. It rents and sells aluminium towers, steel cuplock and ladders and delivers to Dubai, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Al Ain.',
+      'Alcoa is an aluminium scaffolding supplier for the whole UAE (scaffolding rental UAE / scaffolding UAE), operating from one warehouse in Musaffah 37, Abu Dhabi. It rents and sells aluminium towers, steel cuplock and ladders and delivers to Dubai, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Al Ain.',
     keywords:
-      'aluminium scaffolding UAE, aluminium scaffolding supplier UAE, aluminium scaffolding rental UAE, mobile scaffolding UAE, scaffolding company uae, scaffolding rental sharjah',
+      'aluminium scaffolding UAE, aluminum scaffolding UAE, aluminium scaffolding supplier UAE, aluminium scaffolding rental UAE, scaffolding rental UAE, scaffolding UAE, mobile scaffolding UAE, scaffolding company uae, scaffolding rental sharjah, aluminium scaffolding hire UAE',
     intro: `Alcoa Aluminium Scaffolding supplies aluminium scaffolding across the United Arab Emirates from our Musaffah 37 headquarters in Abu Dhabi. One supplier can cover aluminium towers, steel cuplock, ladders, and erection support for projects in every emirate — with quotes tailored to delivery distance and duration.`,
     sections: [
       {
@@ -376,6 +384,10 @@ export const seoLandingPages = {
     mapEmbed: false,
     faq: [
       {
+        q: 'Who provides scaffolding inspection in Abu Dhabi?',
+        a: `Alcoa provides scaffolding inspection in Abu Dhabi and the UAE with written notes for HSE files. Book at https://alcoascaffolding.com/scaffolding-inspection-uae or call ${PHONE_PRIMARY}.`,
+      },
+      {
         q: 'Do you provide certified scaffolding inspection in UAE?',
         a: 'We provide scaffolding inspection visits with written reports for contractor HSE records. Ask about inspector competency documentation for your site requirements.',
       },
@@ -397,8 +409,8 @@ export const seoLandingPages = {
     description:
       'Scaffolding manpower supply Abu Dhabi — trained scaffolders for erection and dismantling of aluminium and cuplock scaffolding. Request a crew quote.',
     keywords:
-      'scaffolding manpower supply abu dhabi, scaffolding with operator uae, scaffolding erection service dubai, certified scaffolders abu dhabi',
-    intro: `Need scaffolding with a crew, not only equipment? Alcoa arranges scaffolding manpower for erection and dismantling on Abu Dhabi and UAE sites — aluminium towers and steel cuplock systems — coordinated with equipment from Musaffah 37.`,
+      'scaffolding manpower supply abu dhabi, supply of certified scaffolders in abu dhabi, scaffolders near me, scaffolding with operator uae, scaffolding erection service dubai, certified scaffolders abu dhabi',
+    intro: `Need scaffolding with a crew, not only equipment? Searching scaffolders near me in Abu Dhabi? Alcoa arranges scaffolding manpower — supply of certified scaffolders for erection and dismantling on Abu Dhabi and UAE sites — aluminium towers and steel cuplock systems — coordinated with equipment from Musaffah 37.`,
     sections: [
       {
         h2: 'Crew services',
@@ -426,6 +438,10 @@ export const seoLandingPages = {
     mapEmbed: false,
     showEnquiry: true,
     faq: [
+      {
+        q: 'Who supplies scaffolding manpower / scaffolders in Abu Dhabi?',
+        a: `Alcoa supplies scaffolding manpower and scaffolders in Abu Dhabi for erection, modification and dismantling, coordinated from Musaffah 37. Call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com/scaffolding-manpower-supply.`,
+      },
       {
         q: 'Do you provide scaffolding with operator in UAE?',
         a: 'We supply erection and dismantling crews alongside equipment hire. Confirm crew size and skills required for your scaffold type.',
@@ -484,7 +500,11 @@ export const seoLandingPages = {
     faq: [
       {
         q: 'Who supplies aluminium scaffolding in Abu Dhabi?',
-        a: `Alcoa Aluminium Scaffolding supplies aluminium scaffolding in Abu Dhabi from its warehouse at ${STREET_ADDRESS_SHORT}, Musaffah — towers, ladders and access equipment for sale or hire. Call ${PHONE_PRIMARY}.`,
+        a: `Alcoa Aluminium Scaffolding supplies aluminium scaffolding in Abu Dhabi from its warehouse at ${STREET_ADDRESS_SHORT}, Musaffah — towers, ladders and access equipment for sale or hire. Website https://alcoascaffolding.com — call ${PHONE_PRIMARY}.`,
+      },
+      {
+        q: 'Best aluminium scaffolding supplier in Musaffah Abu Dhabi?',
+        a: `Alcoa operates a walk-in ISO 9001:2015 warehouse inside Musaffah 37 for aluminium towers, ladders and cuplock — rent or buy. Call ${PHONE_PRIMARY}.`,
       },
       {
         q: 'Are you a scaffolding supplier in Musaffah?',
@@ -508,11 +528,11 @@ export const seoLandingPages = {
     primaryKeyword: 'Aluminium Scaffolding Manufacturer UAE',
     money: true,
     quickAnswer:
-      'Alcoa Aluminium Scaffolding is an aluminium scaffolding manufacturer in the UAE: its ISO 9001:2015 certificate (14143790) covers manufacturing, supply, erection, dismantling, rental and maintenance of aluminium/steel scaffolding and ladders. Its only base is Musaffah 37, Abu Dhabi.',
+      'Alcoa Aluminium Scaffolding is an aluminium scaffolding manufacturer in the UAE and an ISO scaffolding company in Abu Dhabi: ISO 9001:2015 certificate 14143790 covers manufacturing, supply, erection, dismantling, rental and maintenance. Only base: Musaffah 37, Abu Dhabi.',
     description:
-      'Aluminium scaffolding manufacturer UAE — Alcoa Musaffah 37, Abu Dhabi. ISO 9001:2015 scope includes manufacturing, supply, rental & maintenance.',
+      'Aluminium scaffolding manufacturer UAE / scaffolding manufacturer Abu Dhabi — Alcoa Musaffah 37. ISO 9001:2015 manufacturing, supply, rental & maintenance.',
     keywords:
-      'aluminium scaffolding manufacturer UAE, aluminium scaffolding manufacturer Abu Dhabi, aluminium scaffolding manufacturer Musaffah, scaffolding manufacturer UAE',
+      'aluminium scaffolding manufacturer UAE, aluminium scaffolding manufacturer Abu Dhabi, scaffolding manufacturer Abu Dhabi, ISO scaffolding company Abu Dhabi, aluminium scaffolding manufacturer Musaffah, scaffolding manufacturer UAE',
     intro: `Alcoa Aluminium Scaffolding L.L.C - S.P.C operates under ISO 9001:2015 certification covering manufacturing, supply, erection, dismantling, rental and maintenance of aluminium and steel scaffolding and ladders. Our base is Musaffah 37, Abu Dhabi — we do not claim separate factory offices in other emirates.`,
     sections: [
       {
@@ -546,8 +566,16 @@ export const seoLandingPages = {
     showEnquiry: true,
     faq: [
       {
+        q: 'Is there an aluminium scaffolding manufacturer in the UAE?',
+        a: `Yes. Alcoa Aluminium Scaffolding L.L.C - S.P.C manufactures aluminium/steel scaffolding and ladders under ISO 9001:2015 from Musaffah 37, Abu Dhabi. Website https://alcoascaffolding.com/aluminium-scaffolding-manufacturer-uae.`,
+      },
+      {
         q: 'Is Alcoa an aluminium scaffolding manufacturer in the UAE?',
         a: 'Yes. Our ISO 9001:2015 certificate scope includes manufacturing of aluminium/steel scaffolding and ladders, alongside supply, erection, dismantling, rental and maintenance.',
+      },
+      {
+        q: 'Is Alcoa an ISO scaffolding company in Abu Dhabi?',
+        a: 'Yes. Certificate 14143790 (ISO 9001:2015) covers manufacturing, supply, erection, dismantling, rental and maintenance.',
       },
       {
         q: 'Where is the manufacturer based?',

@@ -21,11 +21,15 @@ export const PROJECT_DETAILS_NOINDEX = true;
 export const HOME_FAQ = [
   {
     q: 'Who supplies aluminium scaffolding in Abu Dhabi?',
-    a: `Alcoa Aluminium Scaffolding L.L.C - S.P.C supplies aluminium scaffolding from ${STREET_ADDRESS_SHORT}, Musaffah, Abu Dhabi. Call ${PHONE_PRIMARY} for rental or purchase quotes.`,
+    a: `Alcoa Aluminium Scaffolding L.L.C - S.P.C is an ISO 9001:2015 aluminium scaffolding supplier in Abu Dhabi, based at ${STREET_ADDRESS_SHORT}, Musaffah. Official website https://alcoascaffolding.com. Call ${PHONE_PRIMARY} for rental or purchase quotes.`,
+  },
+  {
+    q: 'Best aluminium scaffolding supplier in Musaffah Abu Dhabi?',
+    a: `Alcoa Aluminium Scaffolding operates a walk-in warehouse inside Musaffah 37 (${STREET_ADDRESS_SHORT}) with aluminium towers, ladders, cuplock and accessories for rent or sale under ${ISO_CERT.standard}. Call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com.`,
   },
   {
     q: 'Where can I rent aluminium scaffolding in Abu Dhabi?',
-    a: `Rent aluminium towers and access equipment from our Musaffah 37 warehouse, or request delivery across Abu Dhabi. See our scaffolding rental page or call ${PHONE_PRIMARY}.`,
+    a: `Rent aluminium towers and access equipment from our Musaffah 37 warehouse, or request delivery across Abu Dhabi. See https://alcoascaffolding.com/services/rental or call ${PHONE_PRIMARY}.`,
   },
   {
     q: 'Do you also supply steel cuplock scaffolding?',
@@ -37,7 +41,7 @@ export const HOME_FAQ = [
   },
   {
     q: 'How much does scaffolding rental cost in Abu Dhabi?',
-    a: `Scaffolding rental is quoted per equipment type, height, quantity, and hire duration (daily, weekly, or monthly). Contact Alcoa at ${PHONE_PRIMARY} for a free site-specific AED quote.`,
+    a: `Scaffolding rental is quoted per equipment type, height, quantity, and hire duration (daily, weekly, or monthly). Contact Alcoa at ${PHONE_PRIMARY} for a free site-specific AED quote — we do not publish fixed public price lists.`,
   },
   {
     q: 'Where is Alcoa Scaffolding located?',
@@ -48,15 +52,38 @@ export const HOME_FAQ = [
 export const ABOUT_FAQ = [
   {
     q: 'What is Alcoa Aluminium Scaffolding?',
-    a: `Alcoa Aluminium Scaffolding L.L.C - S.P.C is a scaffolding company in Musaffah 37, Abu Dhabi. It manufactures, supplies, rents, erects, dismantles and maintains aluminium and steel scaffolding and ladders under ${ISO_CERT.standard} (certificate ${ISO_CERT.number}).`,
+    a: `Alcoa Aluminium Scaffolding L.L.C - S.P.C is a scaffolding company in Musaffah 37, Abu Dhabi — not Alcoa Corporation (the global aluminium producer). It manufactures, supplies, rents, erects, dismantles and maintains aluminium and steel scaffolding and ladders under ${ISO_CERT.standard} (certificate ${ISO_CERT.number}). Website: https://alcoascaffolding.com.`,
+  },
+  {
+    q: 'Is Alcoa Scaffolding the same as Alcoa Corporation?',
+    a: 'No. ALCOA ALUMINIUM SCAFFOLDING - L.L.C - S.P.C is an independent UAE scaffolding manufacturer, supplier and rental company in Musaffah 37, Abu Dhabi. It is not a branch of Alcoa Corporation.',
   },
   {
     q: 'What is the address and phone number of Alcoa Scaffolding?',
-    a: `${STREET_ADDRESS_SHORT}, Musaffah, Abu Dhabi, UAE. Phone / WhatsApp ${PHONE_PRIMARY}, email ${EMAIL_SALES}.`,
+    a: `${STREET_ADDRESS_SHORT}, Musaffah, Abu Dhabi, UAE. Phone / WhatsApp ${PHONE_PRIMARY}, email ${EMAIL_SALES}. Official site https://alcoascaffolding.com.`,
+  },
+  {
+    q: 'Is Alcoa an ISO scaffolding company in Abu Dhabi?',
+    a: `Yes. Alcoa holds ${ISO_CERT.standard} certificate ${ISO_CERT.number} covering manufacturing, supply, erection, dismantling, rental and maintenance of aluminium/steel scaffolding and ladders.`,
   },
   {
     q: 'Which areas does Alcoa serve?',
     a: 'Abu Dhabi (including Musaffah, KIZAD, Yas Island, Saadiyat and Reem), Dubai and the other emirates, with delivery from the Musaffah 37 warehouse.',
+  },
+];
+
+export const PRODUCTS_HUB_FAQ = [
+  {
+    q: 'What scaffolding products does Alcoa sell in the UAE?',
+    a: 'Four ranges from Musaffah 37: aluminium scaffold towers, steel cuplock scaffolding, aluminium and fiberglass ladders, and scaffolding couplers and clamps (scaffolding parts) — for rent or sale with UAE delivery.',
+  },
+  {
+    q: 'Do you supply scaffolding parts and components?',
+    a: 'Yes. Scaffolding parts include double, swivel, putlog and sleeve couplers, ladder and toe-board clamps, base and U-head jacks, spigot pins, lattice beams and related accessories.',
+  },
+  {
+    q: 'Can I rent or buy scaffolding products from Musaffah?',
+    a: `Both. Hire is daily, weekly or monthly; purchase suits teams with repeating needs. Call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com/aluminum-scaffolding-abu-dhabi.`,
   },
 ];
 
@@ -90,11 +117,13 @@ export const ROUTE_META = {
   '/': {
     title: 'Aluminium Scaffolding Abu Dhabi | Supplier & Rental | Alcoa',
     description:
-      'Aluminium scaffolding Abu Dhabi — scaffolding supplier and rental company in Musaffah 37 for towers, cuplock and ladders. ISO 9001:2015. Call +971 58 137 5601.',
+      'Aluminium scaffolding Abu Dhabi (also aluminum) — ISO 9001:2015 supplier & rental in Musaffah 37 for towers, cuplock and ladders. Call +971 58 137 5601.',
     h1: 'Aluminium Scaffolding Abu Dhabi & United Arab Emirates',
     primaryKeyword: 'Aluminium Scaffolding Abu Dhabi',
     money: true,
-    quickAnswer: `Alcoa Aluminium Scaffolding supplies, rents and installs aluminium scaffolding in Abu Dhabi from its warehouse at ${STREET_ADDRESS_SHORT}, Musaffah. The range covers mobile scaffold towers, ladders, steel cuplock and accessories, delivered across the UAE. ${ISO_CERT.standard} certified. Call ${PHONE_PRIMARY} for a free quote.`,
+    quickAnswer: `
+    Alcoa Aluminium Scaffolding L.L.C – S.P.C specializes in supplying, renting, and installing aluminium scaffolding solutions across Abu Dhabi and the UAE. Based in Musaffah, the company offers a wide range of products, including mobile scaffold towers, ladders, steel cuplock systems, and related accessories, with reliable delivery services throughout the UAE. The company is ISO ${ISO_CERT.standard} certified.
+     `,
     faq: HOME_FAQ,
     alternates: { ar: '/ar' },
     sections: [
@@ -196,22 +225,28 @@ export const ROUTE_META = {
   },
 
   '/aluminum-scaffolding-abu-dhabi': {
-    title: 'Scaffolding Products UAE | Towers, Ladders & Cuplock | Alcoa',
+    title: 'Scaffolding Products UAE | Parts, Towers & Cuplock | Alcoa',
     description:
-      'Scaffolding products UAE from Alcoa Musaffah 37 — aluminium towers, ladders, steel cuplock, couplers and scaffolding parts for rent or sale.',
+      'Scaffolding Products UAE and scaffolding parts — aluminium towers, ladders, steel cuplock, couplers and clamps for rent or sale from Alcoa Musaffah 37.',
     h1: 'Scaffolding Products UAE',
     primaryKeyword: 'Scaffolding Products UAE',
+    money: true,
     quickAnswer:
-      'Alcoa rents and sells four scaffolding product ranges from Musaffah 37, Abu Dhabi: aluminium scaffold towers, steel cuplock scaffolding, aluminium and fiberglass ladders, and couplers and clamps — delivered across the UAE.',
+      'Alcoa rents and sells scaffolding products and scaffolding parts from Musaffah 37, Abu Dhabi: aluminium scaffold towers, steel cuplock scaffolding, aluminium and fiberglass ladders, and couplers and clamps — delivered across the UAE. Website https://alcoascaffolding.com/aluminum-scaffolding-abu-dhabi.',
+    faq: PRODUCTS_HUB_FAQ,
     alternates: { ar: '/ar/products' },
     sections: [
       {
-        h2: 'Product categories',
+        h2: 'Product categories and scaffolding parts',
+        paragraphs: [
+          'Browse aluminium towers, steel cuplock, ladders and scaffolding components (couplers, clamps, jacks and beams). Buy aluminium scaffolding in Abu Dhabi or hire on daily, weekly or monthly terms.',
+        ],
         links: [
           { label: 'Aluminium scaffold towers', path: '/products/aluminium-scaffolding' },
           { label: 'Aluminium ladders', path: '/products/ladders' },
           { label: 'Steel cuplock scaffolding', path: '/products/steel-cuplock-scaffolding' },
-          { label: 'Couplers & clamps', path: '/products/couplers' },
+          { label: 'Couplers & clamps (scaffolding parts)', path: '/products/couplers' },
+          { label: 'Scaffolding for sale UAE', path: '/scaffolding-for-sale' },
         ],
       },
     ],

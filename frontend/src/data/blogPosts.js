@@ -459,11 +459,12 @@ export const blogPosts = [
     title: 'Why Professional Scaffolding Installation and Dismantling Matter',
     seoTitle: 'Professional Scaffolding Installation & Dismantling UAE',
     description:
-      'Why professional scaffolding installation and dismantling matter on UAE sites: safety, stability, compliance, speed and protecting equipment and the area below.',
+      'Professional Scaffolding Installation and dismantling matter on UAE sites: safety, stability, compliance, speed and protecting equipment and the area below.',
     excerpt:
       'Most scaffold incidents happen during erection, alteration and dismantling. Here is what professional crews do differently and what to ask before you book.',
     date: '2026-11-08',
     keywords: 'scaffolding installation UAE, scaffolding dismantling UAE, scaffolding erection crew Abu Dhabi',
+    primaryKeyword: 'Professional Scaffolding Installation',
     quickAnswer:
       'Professional scaffolding installation and dismantling matter because erection, alteration and pack-down are the highest-risk phases of a scaffold\'s life. Trained crews follow the manufacturer\'s or design sequence, keep edge protection in place, control dropped objects and the area below, and hand over a scaffold that is level, tied, inspected and documented for site HSE.',
     sections: [
@@ -586,7 +587,8 @@ export const blogPosts = [
       'Step-by-step guidance for erecting an aluminium mobile tower: pre-erection checks, assembly sequence, outriggers, guardrails, moving the tower and common mistakes.',
     date: '2026-06-08',
     updated: '2026-11-08',
-    keywords: 'mobile scaffolding tower UAE, aluminium tower setup, scaffolding tower erection',
+    keywords: 'mobile scaffolding tower UAE, aluminium tower setup, scaffolding tower erection, how to set up a mobile scaffold tower safely',
+    primaryKeyword: 'Set Up a Mobile Scaffold Tower',
     quickAnswer:
       'To set up a mobile scaffold tower safely: follow the manufacturer\'s manual, check every component, build on firm level ground, lock the castors, fit outriggers before climbing higher, install guardrails from a protected position, add toe boards on the working platform, and never move the tower with people or materials on it. Only trained people should erect it.',
     sections: [
@@ -616,6 +618,10 @@ export const blogPosts = [
       },
     ],
     faq: [
+      {
+        q: 'How do I set up a mobile scaffold tower safely?',
+        a: 'Follow the manufacturer manual: firm level ground, lock castors, fit outriggers before climbing higher, install guardrails from a protected position, add toe boards, and never move the tower with people or materials on it. Only trained persons should erect it.',
+      },
       {
         q: 'Can I erect a mobile tower without training?',
         a: 'Only trained and competent persons should erect towers. Alcoa offers training and can supply erection crews for Abu Dhabi and UAE sites.',
@@ -649,6 +655,14 @@ export const blogPosts = [
     quickAnswer:
       'The scaffolding price in the UAE is quoted per project, based on the equipment type, height and quantity, the hire period (daily, weekly or monthly), delivery distance and whether erection and dismantling are included. Longer hire periods usually lower the effective daily cost. Share these details with Alcoa for a written quote.',
     faq: [
+      {
+        q: 'How much does scaffolding rental cost in Abu Dhabi?',
+        a: 'Scaffolding rental cost in Abu Dhabi is quoted per project — equipment type, height, quantity, hire period (daily/weekly/monthly), delivery zone and optional erection. Alcoa does not publish a fixed public AED price list; call +971 58 137 5601 for a free site-specific quote.',
+      },
+      {
+        q: 'What affects scaffolding price in the UAE?',
+        a: 'Equipment type, height and quantity, hire duration, rent vs buy, delivery distance from Musaffah 37, and whether erection, dismantling or inspection labour is included.',
+      },
       {
         q: 'How much does scaffolding rental cost per day in Abu Dhabi?',
         a: 'Daily rates depend on tower type, height, quantity, and accessories. Alcoa provides free AED quotes from Musaffah 37 — call +971 58 137 5601 with your equipment list.',
@@ -688,14 +702,15 @@ export const blogPosts = [
   },
   {
     slug: 'weekly-monthly-scaffolding-rental-abu-dhabi',
-    title: 'Weekly vs Monthly Scaffolding Rental in Abu Dhabi — 2026 Pricing Guide',
-    seoTitle: 'Weekly vs Monthly Scaffolding Rental Abu Dhabi',
+    title: 'Weekly Monthly Scaffolding Rental Abu Dhabi — Pricing Guide',
+    seoTitle: 'Weekly Monthly Scaffolding Rental Abu Dhabi',
     description:
-      'Weekly vs monthly scaffolding rental in Abu Dhabi: when each suits your project, how longer hire lowers the effective daily rate and how to get the best quote.',
+      'Weekly Monthly Scaffolding Rental Abu Dhabi — when each suits your project, how longer hire lowers the effective daily rate and how to get the best quote.',
     excerpt:
       'Compare weekly and monthly scaffolding hire in Abu Dhabi, UAE. When to choose short-term vs long-term rental, how discounts work, and how to get the best price from your supplier.',
     date: '2026-06-10',
-    keywords: 'weekly scaffolding rental Abu Dhabi, monthly scaffolding hire UAE, scaffolding rental price 2026, rent vs buy scaffolding UAE, cuplock rental price per day, aluminium tower monthly hire',
+    keywords: 'weekly monthly scaffolding rental Abu Dhabi, weekly scaffolding rental Abu Dhabi, monthly scaffolding hire UAE, scaffolding rental price 2026, rent vs buy scaffolding UAE, cuplock rental price per day, aluminium tower monthly hire',
+    primaryKeyword: 'Weekly Monthly Scaffolding Rental Abu Dhabi',
     quickAnswer:
       'Choose weekly scaffolding rental in Abu Dhabi for jobs of roughly one to four weeks, and monthly rental for programmes of four weeks or more. Monthly hire usually gives the lowest effective daily rate and simpler invoicing; ask for daily, weekly and monthly options on the same quote.',
     faq: [
@@ -742,15 +757,16 @@ export const blogPosts = [
   },
   {
     slug: 'industrial-scaffolding-oil-gas-abu-dhabi',
-    title: 'Industrial Scaffolding for Oil & Gas Projects in Abu Dhabi — ADNOC Zone Guide',
-    seoTitle: 'Oil & Gas Scaffolding Abu Dhabi | Industrial Guide',
+    title: 'Industrial Scaffolding Oil Gas Abu Dhabi — ADNOC Zone Guide',
+    seoTitle: 'Industrial Scaffolding Oil Gas Abu Dhabi | Guide',
     description:
-      'Oil and gas scaffolding in Abu Dhabi: cuplock systems, erection crews, inspection and documentation for ADNOC-zone, KIZAD and petrochemical sites.',
+      'Industrial Scaffolding Oil Gas Abu Dhabi — cuplock systems, erection crews, inspection and documentation for ADNOC-zone, KIZAD and petrochemical sites.',
     excerpt:
       'How to source HSE-compliant industrial scaffolding for ADNOC-zone, KIZAD, and petrochemical sites in Abu Dhabi. Cuplock systems, erection crews, and documentation requirements explained.',
     date: '2026-06-09',
     updated: '2026-11-08',
-    keywords: 'industrial scaffolding Abu Dhabi, ADNOC scaffolding, oil and gas scaffolding UAE, scaffolding KIZAD, HSE scaffolding Abu Dhabi, cuplock scaffolding industrial',
+    keywords: 'industrial scaffolding oil gas Abu Dhabi, industrial scaffolding Abu Dhabi, ADNOC scaffolding, oil and gas scaffolding UAE, scaffolding KIZAD, HSE scaffolding Abu Dhabi, cuplock scaffolding industrial',
+    primaryKeyword: 'Industrial Scaffolding Oil Gas Abu Dhabi',
     quickAnswer:
       'Oil and gas sites in Abu Dhabi mainly use steel cuplock scaffolding, erected by competent crews, inspected before use and documented for the client\'s HSE system; aluminium towers are used for lighter maintenance access. Alcoa supplies equipment, erection crews and inspection records from Musaffah 37, close to KIZAD and ICAD.',
     faq: [
@@ -793,17 +809,22 @@ export const blogPosts = [
   },
   {
     slug: 'how-to-choose-scaffolding-company-uae',
-    title: 'How to Choose a Scaffolding Company in UAE (10 Things to Check)',
-    seoTitle: 'How to Choose a Scaffolding Company in UAE',
+    title: 'How to Choose Scaffolding Company UAE (10 Things to Check)',
+    seoTitle: 'How to Choose Scaffolding Company UAE',
     description:
-      'Checklist for choosing a scaffolding company in the UAE: warehouse, stock, safety documentation, ISO certification, delivery, erection crews and hire terms.',
+      'How to Choose Scaffolding Company UAE: warehouse, stock, safety documentation, ISO certification, delivery, erection crews and hire terms.',
     excerpt:
       'A practical buyer checklist for scaffolding rental and sale in Abu Dhabi and Dubai — safety, stock, delivery, documentation, and ISO credentials.',
     date: '2026-07-10',
-    keywords: 'how to choose scaffolding company uae, scaffolding company abu dhabi, reliable scaffolding contractor abu dhabi',
+    keywords: 'how to choose scaffolding company UAE, how to choose scaffolding company uae, scaffolding company abu dhabi, reliable scaffolding contractor abu dhabi',
+    primaryKeyword: 'How to Choose Scaffolding Company UAE',
     quickAnswer:
       'When choosing a scaffolding company in the UAE, check that it has a real warehouse you can visit, the equipment you need in stock, clear safety and inspection documentation, relevant certification such as ISO 9001, delivery coverage to your emirate, trained erection crews, and transparent hire, return and damage terms.',
     faq: [
+      {
+        q: 'How do I choose a scaffolding company in the UAE?',
+        a: 'Verify a real Musaffah/Abu Dhabi warehouse, in-stock towers and cuplock, ISO 9001 processes, written inspection notes, UAE delivery, erection crews, and clear daily/weekly/monthly hire terms before you book.',
+      },
       {
         q: 'What should I check before hiring a scaffolding company in Abu Dhabi?',
         a: 'Confirm warehouse location, equipment condition, insurance/HSE documentation, delivery capability, erection options, and whether the company is ISO certified for relevant activities.',
@@ -831,17 +852,22 @@ export const blogPosts = [
   },
   {
     slug: 'how-to-choose-aluminium-scaffold-tower',
-    title: 'How to Choose an Aluminium Scaffold Tower',
-    seoTitle: 'How to Choose an Aluminium Scaffold Tower',
+    title: 'How to Choose Aluminium Scaffold Tower',
+    seoTitle: 'How to Choose Aluminium Scaffold Tower',
     description:
-      'Checklist for choosing an aluminium scaffold tower in Abu Dhabi — width, working height, castors, outriggers, stairway access and when to hire a mobile tower.',
+      'How to Choose Aluminium Scaffold Tower in Abu Dhabi — width, working height, castors, outriggers, stairway access and when to hire a mobile tower.',
     excerpt:
       'Practical checklist for choosing aluminium scaffold towers in Abu Dhabi — width, height, castors, outriggers, and when to hire mobile towers.',
     date: '2026-09-02',
-    keywords: 'aluminium scaffold tower, mobile scaffolding tower Abu Dhabi, how to choose scaffold tower UAE',
+    keywords: 'how to choose aluminium scaffold tower, aluminium scaffold tower, mobile scaffolding tower Abu Dhabi, how to choose scaffold tower UAE',
+    primaryKeyword: 'How to Choose Aluminium Scaffold Tower',
     quickAnswer:
       'To choose an aluminium scaffold tower, match platform width to the space (single width for corridors, double width for facades and two-person work), working height to the task within the manufacturer\'s limits, and access type to how often people climb (stairway towers for frequent access). Choose folding towers if you move between sites often.',
     faq: [
+      {
+        q: 'How do I choose an aluminium scaffold tower?',
+        a: 'Match width to the workface, height to the manufacturer limits, stairway access if people climb often, and folding towers if you relocate between sites. Alcoa can quote from Musaffah 37 once you share those details.',
+      },
       {
         q: 'What size aluminium scaffold tower do I need?',
         a: 'Match platform width and working height to the task. Narrow corridors suit single-width towers; facade work often needs double-width platforms.',

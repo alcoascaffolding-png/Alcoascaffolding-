@@ -43,7 +43,7 @@ export const buildLocalBusinessSchema = (overrides = {}) => ({
   legalName: LEGAL_NAME,
   alternateName: BRAND_ALIASES,
   description:
-    'Aluminium scaffolding manufacturer, supplier and rental company in Musaffah 37, Abu Dhabi — mobile scaffolding towers, steel cuplock, ladders, installation and dismantling across the UAE.',
+    'ALCOA ALUMINIUM SCAFFOLDING - L.L.C - S.P.C is an independent aluminium scaffolding manufacturer, supplier and rental company in Musaffah 37, Abu Dhabi (not Alcoa Corporation) — mobile scaffolding towers, steel cuplock, ladders, installation and dismantling across the UAE.',
   image: DEFAULT_OG_IMAGE,
   logo: LOGO_URL,
   url: SITE_URL,

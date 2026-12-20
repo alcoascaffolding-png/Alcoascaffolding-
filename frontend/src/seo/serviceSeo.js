@@ -6,9 +6,9 @@ import { PHONE_PRIMARY, STREET_ADDRESS_SHORT, OPENING_HOURS_SUMMARY } from '../d
  */
 export const SERVICE_SEO = {
   rental: {
-    title: 'Aluminium Scaffolding Rental Abu Dhabi | Alcoa',
+    title: 'Aluminium Scaffolding Rental Abu Dhabi | Hire | Alcoa',
     description:
-      'Aluminium scaffolding rental Abu Dhabi — daily, weekly & monthly hire from Musaffah 37. Towers, cuplock & ladders with delivery. Free quote.',
+      'Aluminium Scaffolding Rental Abu Dhabi — daily, weekly & monthly hire (rent per day). Towers, cuplock & ladders from Musaffah 37. Free quote.',
     h1: 'Aluminium Scaffolding Rental Abu Dhabi',
     primaryKeyword: 'Aluminium Scaffolding Rental Abu Dhabi',
     money: true,
@@ -16,7 +16,7 @@ export const SERVICE_SEO = {
   'folding-tower': {
     title: 'Mobile Scaffolding Tower Abu Dhabi & UAE | Alcoa',
     description:
-      'Mobile scaffolding tower Abu Dhabi & UAE — folding aluminium towers for rent and sale from Musaffah 37, delivered across the emirates. Free quote.',
+      'Mobile scaffolding tower & folding scaffold tower Abu Dhabi — mobile scaffolding rental from Musaffah 37 across the UAE. Rent or buy. Free quote.',
     h1: 'Mobile Scaffolding Tower Abu Dhabi & UAE',
     primaryKeyword: 'Mobile Scaffolding Tower',
     money: true,
@@ -36,12 +36,103 @@ export const SERVICE_SEO = {
     primaryKeyword: 'Double Width Mobile Scaffold Tower',
   },
   'stairway-scaffolding': {
-    title: 'Stairway Scaffolding Abu Dhabi | Alcoa UAE',
+    title: 'Stairway Scaffolding Abu Dhabi | Suppliers | Alcoa',
     description:
-      'Stairway scaffolding Abu Dhabi — aluminium stairway towers for hire & sale. Delivery from Musaffah 37 across UAE. Free quote.',
+      'Stairway Scaffolding Abu Dhabi — aluminium stairway tower suppliers for hire & sale from Alcoa Musaffah 37. Free quote +971 58 137 5601.',
     h1: 'Stairway Scaffolding Abu Dhabi',
     primaryKeyword: 'Stairway Scaffolding Abu Dhabi',
     money: true,
+  },
+  'putlog-coupler': {
+    title: 'Putlog Coupler (Single Coupler) UAE | Alcoa',
+    description:
+      'Putlog coupler / single coupler for scaffolding — connects putlog tubes to standards. Rent or buy from Alcoa Musaffah 37, Abu Dhabi & UAE.',
+    h1: 'Putlog Coupler (Single Coupler) for Rent & Sale UAE',
+    primaryKeyword: 'Putlog Coupler',
+  },
+  'ladder-clamp': {
+    title: 'Scaffolding Ladder Clamp UAE | Sale & Rent | Alcoa',
+    description:
+      'Scaffolding ladder clamp — U-shaped clamp with wing nut to secure ladders to scaffold. Rent or buy from Alcoa Musaffah 37.',
+    h1: 'Scaffolding Ladder Clamp for Rent & Sale UAE',
+    primaryKeyword: 'Scaffolding Ladder Clamp',
+  },
+  'toe-board-clamp': {
+    title: 'Toe Board Clamp Scaffolding UAE | Alcoa',
+    description:
+      'Toe board clamp for scaffolding — secures toe boards on working platforms. Rent or buy from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'Toe Board Clamp for Rent & Sale UAE',
+    primaryKeyword: 'Toe Board Clamp',
+  },
+  'shuttering-clamp': {
+    title: 'Shuttering Clamp Scaffolding UAE | Alcoa',
+    description:
+      'Shuttering clamp for formwork and scaffolding applications. Rent or buy from Alcoa Musaffah 37, Abu Dhabi and UAE.',
+    h1: 'Shuttering Clamp for Rent & Sale UAE',
+    primaryKeyword: 'Shuttering Clamp',
+  },
+  'spigot-pin': {
+    title: 'Spigot Pin Scaffolding UAE | Sale & Rent | Alcoa',
+    description:
+      'Spigot pin for scaffolding tube joints. Rent or buy scaffolding spigot pins from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'Spigot Pin for Rent & Sale UAE',
+    primaryKeyword: 'Spigot Pin',
+  },
+  'u-head-jack': {
+    title: 'U Head Jack Scaffolding UAE | Alcoa',
+    description:
+      'U head jack (U-head jack) for cuplock and propping. Rent or buy from Alcoa Musaffah 37, Abu Dhabi and UAE.',
+    h1: 'U Head Jack for Rent & Sale UAE',
+    primaryKeyword: 'U Head Jack',
+  },
+  'board-retaining-coupler': {
+    title: 'Board Retaining Coupler UAE | Alcoa',
+    description:
+      'Board retaining coupler for scaffolding decks. Rent or buy from Alcoa Musaffah 37, Abu Dhabi and UAE.',
+    h1: 'Board Retaining Coupler for Rent & Sale UAE',
+    primaryKeyword: 'Board Retaining Coupler',
+  },
+  'universal-clamp': {
+    title: 'Universal Clamp Scaffolding UAE | Alcoa',
+    description:
+      'Universal Clamp Scaffolding accessory for tube connections. Rent or buy from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'Universal Clamp Scaffolding for Rent & Sale UAE',
+    primaryKeyword: 'Universal Clamp Scaffolding',
+  },
+  'double-coupler': {
+    title: 'Double Coupler Scaffolding UAE | Alcoa',
+    description:
+      'Double coupler (right-angle) for scaffolding tubes. Rent or buy from Alcoa Musaffah 37, Abu Dhabi and UAE.',
+    h1: 'Double Coupler for Rent & Sale UAE',
+    primaryKeyword: 'Double Coupler',
+  },
+  'prop-jacks': {
+    title: 'Prop Jack Scaffolding UAE | Sale & Rent | Alcoa',
+    description:
+      'Prop jack for scaffolding and formwork support. Rent or buy prop jacks from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'Prop Jack for Rent & Sale UAE',
+    primaryKeyword: 'Prop Jack',
+  },
+  'base-jacks': {
+    title: 'Base Jack Scaffolding UAE | Sale & Rent | Alcoa',
+    description:
+      'Base jack for cuplock and tube scaffolding. Rent or buy base jacks from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'Base Jack for Rent & Sale UAE',
+    primaryKeyword: 'Base Jack',
+  },
+  'lattice-beam': {
+    title: 'Lattice Beam UAE | Scaffolding | Alcoa',
+    description:
+      'Lattice beam UAE for scaffolding and formwork spans. Rent or buy from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'Lattice Beam UAE for Rent & Sale',
+    primaryKeyword: 'Lattice Beam UAE',
+  },
+  'aluminium-beam': {
+    title: 'I Beam Scaffolding (Aluminium) UAE | Alcoa',
+    description:
+      'I Beam Scaffolding — aluminium I-beam component for spans and support. Rent or buy from Alcoa Musaffah 37, Abu Dhabi.',
+    h1: 'I Beam Scaffolding (Aluminium) for Rent & Sale UAE',
+    primaryKeyword: 'I Beam Scaffolding',
   },
   'cantilever-scaffolding': {
     title: 'Cantilever Scaffolding Abu Dhabi | Alcoa UAE',
@@ -103,12 +194,13 @@ export const SERVICE_SEO = {
 };
 
 export const SERVICE_QUICK_ANSWERS = {
-  rental: `Alcoa rents aluminium scaffold towers, steel cuplock, ladders and accessories in Abu Dhabi on daily, weekly or monthly terms from its Musaffah 37 warehouse. Delivery covers Abu Dhabi, Dubai and the UAE, or collect from ${STREET_ADDRESS_SHORT}. Pricing is quoted per project — call ${PHONE_PRIMARY}.`,
-  'folding-tower': `Alcoa rents and sells aluminium mobile scaffolding towers — folding, single-width and double-width — in Abu Dhabi and across the UAE. Towers are delivered from Musaffah 37 or collected from the warehouse; hire is daily, weekly or monthly with optional erection crews.`,
+  rental: `Alcoa rents and hires aluminium scaffold towers, steel cuplock, ladders and accessories in Abu Dhabi on daily (rent per day), weekly or monthly terms from its Musaffah 37 warehouse. Delivery covers Abu Dhabi, Dubai and the UAE, or collect from ${STREET_ADDRESS_SHORT}. Pricing is quoted per project — call ${PHONE_PRIMARY} or visit https://alcoascaffolding.com/services/rental.`,
+  'folding-tower': `Alcoa rents and sells aluminium mobile scaffolding towers and folding scaffold towers — single-width and double-width — in Abu Dhabi and across the UAE (mobile scaffolding rental). Towers ship from Musaffah 37; hire is daily, weekly or monthly with optional erection crews. Website https://alcoascaffolding.com/services/folding-tower.`,
   installation: `Alcoa installs (erects) aluminium towers and steel cuplock scaffolding on Abu Dhabi and UAE sites with its own crews, followed by a handover check. Installation is quoted per site from height, deck area, access and duration.`,
   'installation-disassembly': `Alcoa dismantles, modifies and removes aluminium and steel cuplock scaffolding across the UAE. Crews pack down in a controlled sequence, load out equipment and leave the area clear; dismantling can be booked with or without Alcoa hire equipment.`,
-  'stairway-scaffolding': `Stairway scaffolding is a tower with an internal staircase instead of ladders, giving safer access to upper platforms. Alcoa rents and sells aluminium stairway towers in Abu Dhabi from Musaffah 37.`,
-  'cantilever-scaffolding': `Cantilever scaffolding projects the working platform out over an obstruction where standards cannot sit directly below. Alcoa supplies cantilever configurations for rent or sale in Abu Dhabi and Dubai from Musaffah 37.`,
+  'stairway-scaffolding': `Stairway scaffolding suppliers in Abu Dhabi: Alcoa Aluminium Scaffolding rents and sells aluminium stairway towers (internal staircase instead of ladders) from Musaffah 37 with UAE delivery. Official product page https://alcoascaffolding.com/services/stairway-scaffolding — call ${PHONE_PRIMARY}.`,
+  'cantilever-scaffolding': `Cantilever scaffolding projects the working platform out over an obstruction where standards cannot sit directly below. Alcoa is a cantilever scaffolding supplier in Abu Dhabi for rent or sale from Musaffah 37 — https://alcoascaffolding.com/services/cantilever-scaffolding.`,
+  'putlog-coupler': `A putlog coupler (also called a single coupler) is a single-ended scaffolding coupler with a fixed hook that connects a putlog tube to a standard. Alcoa supplies putlog couplers for rent or sale from Musaffah 37, Abu Dhabi.`,
   'aluminium-rolling-platform': `An aluminium rolling platform is a lightweight, wheeled work platform for short elevated tasks such as painting and maintenance. Alcoa rents and sells rolling platforms in Abu Dhabi from Musaffah 37.`,
   'single-width-scaffolding': `A single width mobile scaffold tower is a narrow aluminium tower on castors for corridors and tight spaces. Alcoa rents and sells single width towers in Abu Dhabi from Musaffah 37.`,
   'double-width-scaffolding': `A double width mobile scaffold tower has a wider platform so two people can work side by side on facades and ceilings. Alcoa rents and sells double width towers in Abu Dhabi from Musaffah 37.`,
@@ -119,28 +211,6 @@ const hoursLine = `Mon–Sat business hours (${OPENING_HOURS_SUMMARY})`;
 
 /** Service-specific FAQs for priority pages; others use the generic template in serviceRichContent. */
 export const SERVICE_FAQ = {
-  rental: [
-    {
-      q: 'Where can I rent aluminium scaffolding in Abu Dhabi?',
-      a: `From Alcoa's warehouse at ${STREET_ADDRESS_SHORT}, Musaffah, or with delivery to your Abu Dhabi site. Call or WhatsApp ${PHONE_PRIMARY}.`,
-    },
-    {
-      q: 'What are the rental periods for scaffolding?',
-      a: 'Daily, weekly and monthly hire. Weekly and monthly terms usually lower the effective daily cost on longer programmes; ask for all three options on your quote.',
-    },
-    {
-      q: 'Can I rent a mobile scaffolding tower for one day?',
-      a: 'Yes, subject to availability. One-day hire is common for short maintenance and installation jobs.',
-    },
-    {
-      q: 'Do you rent steel cuplock as well as aluminium towers?',
-      a: 'Yes. Cuplock standards, ledgers, transoms, jacks and planks are available for hire alongside aluminium towers and ladders.',
-    },
-    {
-      q: 'Is installation included in the rental price?',
-      a: 'Equipment hire and installation are quoted as separate lines. You can hire equipment only, or add erection and dismantling crews.',
-    },
-  ],
   'folding-tower': [
     {
       q: 'Where can I rent a mobile scaffolding tower in Abu Dhabi?',
@@ -201,6 +271,10 @@ export const SERVICE_FAQ = {
   ],
   'stairway-scaffolding': [
     {
+      q: 'Who are stairway scaffolding suppliers in Abu Dhabi?',
+      a: `Alcoa Aluminium Scaffolding supplies aluminium stairway scaffolding towers for rent and sale from Musaffah 37. Website https://alcoascaffolding.com/services/stairway-scaffolding — call ${PHONE_PRIMARY}.`,
+    },
+    {
       q: 'What is stairway scaffolding used for?',
       a: 'For safer, frequent access between levels on construction and maintenance sites — workers climb stairs instead of internal ladders.',
     },
@@ -220,7 +294,43 @@ export const SERVICE_FAQ = {
     },
     {
       q: 'Do you supply cantilever scaffolding in Abu Dhabi?',
-      a: 'Yes, for rent and sale from Musaffah 37. Share the span, load and height for a recommendation and quote.',
+      a: `Yes. Alcoa is a cantilever scaffolding supplier in Abu Dhabi for rent and sale from Musaffah 37. Share the span, load and height — call ${PHONE_PRIMARY}.`,
+    },
+  ],
+  'putlog-coupler': [
+    {
+      q: 'What is a putlog coupler / single coupler used for?',
+      a: 'A putlog coupler (single coupler) connects one tube — typically a putlog or transom — to a standard with a fixed hook end. It is used where a full right-angle double coupler is not required.',
+    },
+    {
+      q: 'Do you sell putlog couplers in Abu Dhabi?',
+      a: `Yes. Putlog (single) couplers are available for rent or sale from Alcoa Musaffah 37 with UAE delivery. Call ${PHONE_PRIMARY}.`,
+    },
+  ],
+  rental: [
+    {
+      q: 'Where can I rent aluminium scaffolding in Abu Dhabi?',
+      a: `From Alcoa's warehouse at ${STREET_ADDRESS_SHORT}, Musaffah, or with delivery to your Abu Dhabi site. Call or WhatsApp ${PHONE_PRIMARY}. Website https://alcoascaffolding.com/services/rental.`,
+    },
+    {
+      q: 'What are the rental periods for scaffolding?',
+      a: 'Daily, weekly and monthly hire (scaffolding rent per day is available subject to stock). Weekly and monthly terms usually lower the effective daily cost on longer programmes.',
+    },
+    {
+      q: 'Can I hire aluminium scaffolding in Abu Dhabi?',
+      a: 'Yes — aluminium scaffolding hire Abu Dhabi is available for towers, cuplock and ladders from Musaffah 37 with UAE delivery.',
+    },
+    {
+      q: 'Can I rent a mobile scaffolding tower for one day?',
+      a: 'Yes, subject to availability. One-day hire is common for short maintenance and installation jobs.',
+    },
+    {
+      q: 'Do you rent steel cuplock as well as aluminium towers?',
+      a: 'Yes. Cuplock standards, ledgers, transoms, jacks and planks are available for hire alongside aluminium towers and ladders.',
+    },
+    {
+      q: 'Is installation included in the rental price?',
+      a: 'Equipment hire and installation are quoted as separate lines. You can hire equipment only, or add erection and dismantling crews.',
     },
   ],
   'aluminium-rolling-platform': [

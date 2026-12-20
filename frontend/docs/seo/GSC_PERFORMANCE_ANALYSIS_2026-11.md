@@ -103,9 +103,11 @@ Off-target countries (India, US, UK) have about 2,200 impressions and few clicks
 - Win Dubai reviews that mention Dubai jobs.
 - Don't expect page-1 Dubai rankings without Dubai links and reviews.
 
-## 5. Code changes — applied locally on 9 Nov 2026, NOT deployed yet
+## 5. Code changes — deployed with Nov 2026 launch (status corrected 16 Nov 2026)
 
-All 8 items below are in the codebase and pass the build guard. They are waiting for your deploy. All price figures were also removed from the site, per the owner's decision. Final wording differs slightly from the proposals:
+> **Update:** These eight items are on `main` and live on alcoascaffolding.com (verified homepage title + AI Overview citations in the 15 Nov Incognito audit). Treat the Aug–7 Nov GSC export above as the **pre-fix** baseline only. A further visibility pass (ChatGPT competitive FAQs, optional/informational synonyms, components) shipped after 16 Nov 2026 — see [VISIBILITY_SCORECARD.md](./VISIBILITY_SCORECARD.md).
+
+All 8 items below are in the codebase. All price figures were also removed from the site, per the owner's decision. Final wording differs slightly from the proposals:
 - homepage title `Aluminium Scaffolding Abu Dhabi | Supplier & Rental | Alcoa`
 - blog title `Scaffolding Price in UAE 2026: Rental Cost Factors`
 - component titles `{Scaffolding} {Component} | Sale & Rent UAE | Alcoa`

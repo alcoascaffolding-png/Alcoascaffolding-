@@ -5,15 +5,19 @@ export const PRODUCT_SEO = {
   'aluminium-scaffolding': {
     title: 'Aluminium Scaffold Tower Abu Dhabi | Alcoa UAE',
     description:
-      'Aluminium scaffold towers Abu Dhabi — mobile, folding & stairway systems for rent or sale from Musaffah 37. Browse the Alcoa aluminium range.',
+      'Aluminium scaffold tower & aluminium tower scaffold Abu Dhabi — mobile, folding & stairway systems for rent or sale from Musaffah 37.',
     h1: 'Aluminium Scaffold Towers Abu Dhabi',
     primaryKeyword: 'Aluminium Scaffold Tower',
     money: true,
-    quickAnswer: `Alcoa rents and sells aluminium scaffold towers in Abu Dhabi: single-width, double-width, folding, stairway, bridge, combination and cantilever configurations. Towers are lightweight, wheeled and fitted with guardrails and outriggers as specified, and ship from ${STREET_ADDRESS_SHORT}, Musaffah.`,
+    quickAnswer: `Alcoa rents and sells aluminium scaffold towers (aluminium tower scaffold) in Abu Dhabi: single-width, double-width, folding scaffold towers, stairway, bridge, combination and cantilever configurations. Towers ship from ${STREET_ADDRESS_SHORT}, Musaffah.`,
     faq: [
       {
         q: 'Who sells aluminium scaffold towers in Abu Dhabi?',
         a: `Alcoa Aluminium Scaffolding sells and rents aluminium scaffold towers from its Musaffah 37 warehouse. Call ${PHONE_PRIMARY} for a quote.`,
+      },
+      {
+        q: 'How do I choose an aluminium scaffold tower?',
+        a: 'Match width to the workface (single vs double), choose stairway towers for frequent climbing, and folding towers when you move between sites often. See our choose-tower guide for load and height tips.',
       },
       {
         q: 'Which aluminium tower do I need?',
@@ -32,11 +36,11 @@ export const PRODUCT_SEO = {
     h1: 'Aluminium Ladder Supplier Abu Dhabi & UAE',
     primaryKeyword: 'Aluminium Ladder Supplier',
     money: true,
-    quickAnswer: `Alcoa is an aluminium ladder supplier in Abu Dhabi serving the UAE, with A-type, straight, extension, multi-purpose and platform ladders plus non-conductive fiberglass ladders for electrical work. Rent or buy from ${STREET_ADDRESS_SHORT}, Musaffah.`,
+    quickAnswer: `Alcoa Aluminium Scaffolding LLC is an aluminium ladder supplier in Abu Dhabi and the UAE (website https://alcoascaffolding.com/products/ladders). Range: A-type, straight, extension, multi-purpose and platform ladders plus non-conductive fiberglass ladders for electrical work. Rent or buy from ${STREET_ADDRESS_SHORT}, Musaffah — call ${PHONE_PRIMARY}.`,
     faq: [
       {
-        q: 'Who sells aluminium ladders in Abu Dhabi?',
-        a: `Alcoa Aluminium Scaffolding supplies aluminium and fiberglass ladders from Musaffah 37 for sale or hire. Call ${PHONE_PRIMARY}.`,
+        q: 'Who sells aluminium ladders in Abu Dhabi or the UAE?',
+        a: `Alcoa Aluminium Scaffolding LLC sells and rents aluminium and fiberglass ladders from Musaffah 37, Abu Dhabi, with UAE delivery. Official product page: https://alcoascaffolding.com/products/ladders — phone ${PHONE_PRIMARY}, email sales@alcoascaffolding.com.`,
       },
       {
         q: 'Should I use an aluminium or fiberglass ladder?',
@@ -45,6 +49,10 @@ export const PRODUCT_SEO = {
       {
         q: 'Do you supply ladders in bulk across the UAE?',
         a: 'Yes. Bulk ladder orders for contractors and facility teams are quoted with delivery to Abu Dhabi, Dubai and the other emirates.',
+      },
+      {
+        q: 'Where can I see Alcoa ladder products online?',
+        a: 'Browse the full ladder range and request a quote at https://alcoascaffolding.com/products/ladders.',
       },
     ],
   },
@@ -55,7 +63,7 @@ export const PRODUCT_SEO = {
     h1: 'Steel Cuplock Scaffolding UAE',
     primaryKeyword: 'Steel Cuplock Scaffolding',
     money: true,
-    quickAnswer: `Alcoa supplies steel cuplock scaffolding across the UAE for rent or sale — vertical standards, ledgers, intermediate transoms, base and U-head jacks, and steel or wooden planks — from ${STREET_ADDRESS_SHORT}, Musaffah, with optional erection and dismantling crews.`,
+    quickAnswer: `Alcoa supplies steel cuplock scaffolding across the UAE for rent or sale — vertical standards, ledgers, intermediate transoms, base and U-head jacks, and steel or wooden planks — from ${STREET_ADDRESS_SHORT}, Musaffah, with optional erection and dismantling crews. Website https://alcoascaffolding.com/products/steel-cuplock-scaffolding.`,
     sections: [
       {
         h2: 'What is cuplock scaffolding?',
@@ -82,11 +90,11 @@ export const PRODUCT_SEO = {
     faq: [
       {
         q: 'Who supplies steel cuplock scaffolding in the UAE?',
-        a: `Alcoa Aluminium Scaffolding supplies cuplock components for rent and sale from Musaffah 37, Abu Dhabi, with delivery across the UAE. Call ${PHONE_PRIMARY}.`,
+        a: `Alcoa Aluminium Scaffolding supplies cuplock components for rent and sale from Musaffah 37, Abu Dhabi, with delivery across the UAE. Website https://alcoascaffolding.com/products/steel-cuplock-scaffolding — call ${PHONE_PRIMARY}.`,
       },
       {
-        q: 'What are the main cuplock components?',
-        a: 'Vertical standards, horizontal ledgers, intermediate transoms, base jacks, U-head jacks and planks, plus couplers and tube where tube-and-fitting sections are needed.',
+        q: 'What are the components of cuplock scaffolding?',
+        a: 'Main cuplock scaffolding components are vertical standards, horizontal ledgers, intermediate transoms, base jacks, U-head jacks and planks, plus couplers and tube where tube-and-fitting sections are needed. See also our cuplock components guide.',
       },
       {
         q: 'Can you erect cuplock scaffolding for us?',
@@ -99,16 +107,20 @@ export const PRODUCT_SEO = {
     ],
   },
   couplers: {
-    title: 'Scaffolding Couplers & Clamps UAE | Alcoa',
+    title: 'Scaffolding Couplers & Clamps UAE | Parts | Alcoa',
     description:
-      'Scaffolding couplers and clamps UAE — double, swivel, putlog, sleeve, beam and board-retaining couplers for rent or sale from Musaffah 37.',
+      'Scaffolding Couplers and clamps UAE — double, swivel, putlog, sleeve, beam and board-retaining parts. Rent or buy from Musaffah 37.',
     h1: 'Scaffolding Couplers & Clamps UAE',
     primaryKeyword: 'Scaffolding Couplers',
-    quickAnswer: `Alcoa supplies scaffolding couplers and clamps across the UAE — double (right-angle), swivel, putlog, sleeve, beam, board-retaining and toe-board clamps, plus pins and tie rods — for rent or sale from ${STREET_ADDRESS_SHORT}, Musaffah.`,
+    quickAnswer: `Alcoa supplies scaffolding parts — couplers and clamps — across the UAE: double (right-angle), swivel, putlog, sleeve, beam, board-retaining and toe-board clamps, plus pins and tie rods — for rent or sale from ${STREET_ADDRESS_SHORT}, Musaffah.`,
     faq: [
       {
         q: 'What is the difference between a double and a swivel coupler?',
         a: 'A double coupler joins two tubes at a fixed right angle; a swivel coupler joins them at any angle, typically for bracing.',
+      },
+      {
+        q: 'What is a putlog coupler / single coupler used for?',
+        a: 'A putlog (single) coupler connects one tube to a standard with a fixed hook — used for putlogs and similar single-tube connections.',
       },
       {
         q: 'Do you sell couplers in bulk?',
